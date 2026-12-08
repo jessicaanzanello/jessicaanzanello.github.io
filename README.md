@@ -13,6 +13,8 @@ University of Padova, supervised by Prof. Andrea Lucchini.
 
 [Curriculum vitae (PDF)](cvDec.pdf) · [Email](mailto:j.anzanello@campus.unimib.it)
 
+At the University of Milano-Bicocca, I am one of the organisers of the algebra seminar [AlBicocca](https://sites.google.com/unimib.it/algebra-in-bicocca-english/algebra-seminar), and the PhD students’ mathematics seminar [Insalate di Matematica](https://sites.google.com/view/insalate-di-matematica/home).
+
 ## Publications
 
 - [On the proportion of derangements in affine classical groups](https://doi.org/10.1017/fms.2026.10210). *Forum of Mathematics, Sigma* (2026).
